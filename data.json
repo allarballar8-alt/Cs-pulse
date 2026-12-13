@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T18:57:30+00:00",
+ "updated": "2026-12-13T01:26:43+00:00",
  "items": [
   {
    "id": 201,
@@ -16,20 +16,6 @@
    "v": "ISRO Careers & ICRB Portal (isro.gov.in)",
    "l": "https://www.isro.gov.in",
    "pyq": "ISRO CS 2023 & 2025 PYQs"
-  },
-  {
-   "id": 202,
-   "t": "C-DAC Project Engineer & Project Associate (Fresher) CBT Admit Card",
-   "c": "Admit Cards",
-   "p": "Urgent",
-   "d": "2026-11-28",
-   "posted": "2026-11-20",
-   "s": "Centre for Development of Advanced Computing (C-DAC)",
-   "y": "4th Year",
-   "k": "CDAC-JIT",
-   "x": "C-DAC Official Update (Nov 20, 2026): Admit Card download is now live for the Computer Based Test (CBT) for Project Engineer (Fresher) and Project Associate (Fresher) under C-DAC TVM-JIT14 and Advt. No. CORP/JIT/03/2026 across 11 C-DAC centres.",
-   "v": "C-DAC Careers Portal (cdac.in)",
-   "l": "https://www.cdac.in"
   },
   {
    "id": 203,
@@ -223,16 +209,6 @@
    "l": "https://sih.gov.in"
   },
   {
-   "id": 359749987,
-   "t": "ASRB ICAR Technical Assistant Vacancy 2026: T-3, T-4 and Category-Wise Posts",
-   "c": "Jobs",
-   "d": "2026-12-12",
-   "s": "PW",
-   "x": "Reported by PW. Open the link for the full notice.",
-   "l": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZGJSdDhhMXhEWG53RjU3aE1SdzBXZUtGOVpvWjkxRUhNZXRJdjFtZmd4ekdhcjk5UTB5WVBsNk5VbFZ3UWhMVFZ4MzUyX04tOG9RMDNSeVp3NjZkUmYzckJ3QWJFczJIU1E5Zy0wRTBUelNVRjNsT2R2Y3ZtbUhXZw?oc=5",
-   "n": 1
-  },
-  {
    "id": 59053281,
    "t": "AIIMS New Delhi Project Technical Support III Recruitment 2026 – Apply Online",
    "c": "Jobs",
@@ -283,43 +259,53 @@
    "n": 1
   },
   {
+   "id": 6053574,
+   "t": "PSU Jobs Through GATE 2027: Check Eligibility, Age Limit, Required GATE Score and Recruitm",
+   "c": "Jobs",
+   "d": "2026-12-10",
+   "s": "PW",
+   "x": "Reported by PW. Open the link for the full notice.",
+   "l": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAtb0ZRNnhac1VSODVRWEcyU0oteVVnbjU3T2M4cW1PUUxJQjltQkhzUU1QMG45QkFnLVNmVnRKWGwtM3JrZHJZN0pWLUhoN2tGV0ZfVk1CYng4QkV3Nmd3ZUlLVURrNjh6ZFFz?oc=5",
+   "n": 1
+  },
+  {
+   "id": 841872907,
+   "t": "CTET Exam Analysis 2026 for Shift 1 Paper 2 (12 Dec), Check Attempts and Difficulty Level",
+   "c": "Exams",
+   "d": "2026-12-13",
+   "s": "Adda247",
+   "x": "Reported by Adda247. Open the link for the full notice.",
+   "l": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcUhYTW9CcVpsb3R3YUFSSUV6elBzNjVYMDI0NjRTYnpzbzFvaDNoeU5EOGdPYmRFaUtuR3daSGczaVNNTmZPaWFoLUZOS0hycExjVU94Q3Y0cU1LYWUzMmNJY096VHA5emZ6YnhON2NTWUpkYmlUVHIxbFhYbDVnOVNPVDd0Y2lSWWF5RFBsOA?oc=5",
+   "n": 1
+  },
+  {
+   "id": 476965320,
+   "t": "CTET Admit Card 2026 OUT @ctet.nic.in , Download December Hall Ticket PDF",
+   "c": "Exams",
+   "d": "2026-12-13",
+   "s": "Adda247",
+   "x": "Reported by Adda247. Open the link for the full notice.",
+   "l": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4zYUtFYUpIWlNfQlhjaUdRenUwQzNrRjlLR2VaMV9RaG1EU0ZoMnREV2tQQWtOWDhycXZaclpVQm8tMVlBRTA4ZnQ4ZXFPNWR0Y0RrdDhpQmlVeHBIRTVTQmRJYm5rbWVmMVJROFZuaVlWRHZhdUpZ?oc=5",
+   "n": 1
+  },
+  {
    "id": 855382147,
    "t": "UGC NET 2026 Exam Day Guidelines: Check Reporting Time, Dress Code & List of Prohibited It",
    "c": "Exams",
-   "d": "2026-12-12",
+   "d": "2026-12-13",
    "s": "Shiksha.com",
    "x": "Reported by Shiksha.com. Open the link for the full notice.",
    "l": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYm94UEM4WnhiX056TDJKSl83NU03d2lEZXBjSTZnRWZpeC1fUk1CeU1TUUY4bHRHMFZvTE5QQXpTa3ZEZDR6cEhDRnoyM2NHeGluMGxWT1VIUjg0THRESUpXemMxUVlBcWJpazhnTVdxTHdpdnc2Mld1QWhDZnM4ME9OYU02aEo0ekNhQXlWMnp6UQ?oc=5",
    "n": 1
   },
   {
-   "id": 297338584,
-   "t": "CSIR NET Exam Pattern 2026, Subject Wise Weightage, Marking Scheme",
+   "id": 111522937,
+   "t": "NTA extends last date for UGC NET December 2026 exam applications",
    "c": "Exams",
    "d": "2026-12-12",
-   "s": "Adda247",
-   "x": "Reported by Adda247. Open the link for the full notice.",
-   "l": "https://news.google.com/rss/articles/CBMic0FVX3lxTE01Yi1lM1VlVS1zMmVZVTNxVkphU0J5cGs2MEwyMjdvWFhMMzB4T2dZZ2dTbHB4ck5UNDFOUVc0VDF6cHVwZEtFcVJNN1N0azgyMWRaQTZqeXBSQV96MEtUakZxR3c1VVdXRTVYR3ZCRENsVTA?oc=5",
-   "n": 1
-  },
-  {
-   "id": 777050732,
-   "t": "UP TGT PGT Syllabus 2026, Subject-Wise PDF Download and Exam Pattern",
-   "c": "Exams",
-   "d": "2026-12-12",
-   "s": "Adda247",
-   "x": "Reported by Adda247. Open the link for the full notice.",
-   "l": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80Y2dwQzJzdW5UN0k1ZWhGc2NPQnVPcVpQMDFqNjdyRWR6a19HM2ZrNEJ0eWgzWjlBY0pHZlVjNVRQYXJIS3FXVGlmVERsUEJyYnBKd0kzdWp5c2xxdU9ReXc3eVVySFljaGU3dTdGUU0?oc=5",
-   "n": 1
-  },
-  {
-   "id": 759254356,
-   "t": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age L",
-   "c": "Exams",
-   "d": "2026-12-12",
-   "s": "Adda247",
-   "x": "Reported by Adda247. Open the link for the full notice.",
-   "l": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNa2VpZ3phT1lqSk12dWN4dGtZSVJEQ1JoT1NLSkhPRDVRanBNSVZPNDFWTW42eGZwb2VocUh6WnB2OWtORWRPTUF2Tng5TUdkNXNFOEMzOEIxOHZaWFFKWThkZlpzcTc5SXBPVGNzcW1LYUdYdlFsNnBYSmk5SVhGMmFRaw?oc=5",
+   "s": "News On AIR",
+   "x": "Reported by News On AIR. Open the link for the full notice.",
+   "l": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNamthMDN1ZDhnRjhkd0hjaUZhUnhBcVRYbEsyRkRJeXU4WnN3TGZFZEV5TzRia1hfQzRzdjI1RWVEYXZETW5Held1Q0tVemE2cXlWWENpZy04TFFjMy1vNlN6THFqbjFTay0zTFdoR21pSzh0bUVNelAzejlRY3NPZzFWS3hYaTM2RkljWXJxQVNmQlpmSEE?oc=5",
    "n": 1
   },
   {
@@ -333,13 +319,13 @@
    "n": 1
   },
   {
-   "id": 51621957,
-   "t": "UP PGT Apply Online 2026, Registration Link and Fees, Last Date Today",
+   "id": 777050732,
+   "t": "UP TGT PGT Syllabus 2026, Subject-Wise PDF Download and Exam Pattern",
    "c": "Exams",
    "d": "2026-12-12",
    "s": "Adda247",
    "x": "Reported by Adda247. Open the link for the full notice.",
-   "l": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBRTWZxUXJjazNHeUdJMU9KdTloT1RqbXRkaUtKd3pRaW9KS2NRcFZNSnNsUk45QzlQNUZoMlZ1RlNtTmQ4ZFZVWDllaTVjRDhLdTBKRGZlMTZBMDBZMVFRNUd4eTM5NXFtLVNtU19oeDhCTEVoSlJ3?oc=5",
+   "l": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80Y2dwQzJzdW5UN0k1ZWhGc2NPQnVPcVpQMDFqNjdyRWR6a19HM2ZrNEJ0eWgzWjlBY0pHZlVjNVRQYXJIS3FXVGlmVERsUEJyYnBKd0kzdWp5c2xxdU9ReXc3eVVySFljaGU3dTdGUU0?oc=5",
    "n": 1
   },
   {
@@ -363,43 +349,43 @@
    "n": 1
   },
   {
-   "id": 686104175,
+   "id": 308544406,
+   "t": "SNAP 2026 Test 1 Tomorrow, Check Reporting Time and Rules",
+   "c": "Admit Cards",
+   "d": "2026-12-12",
+   "s": "KollegeApply News",
+   "x": "Reported by KollegeApply News. Open the link for the full notice.",
+   "l": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOc0dPeFlCZE1CTHBEbjhGeDdPb1pGR3E0RmpDamoxRjNYamdsZW1oVHk4VjlheURfVHg0X3BZNDdLejd1YUFqbUxyZUV1WThTbVMyYU4tTWdBMHd4ZTZvWHV1NmZJZzJEZkZEQ1puQTE2MkFCNjZYb2ItVTVVQ28tRUk5YUJUSUVHNjByTlBHTWRlSW8xdW9xeGRSYUV2UWcwUldF?oc=5",
+   "n": 1
+  },
+  {
+   "id": 780954178,
+   "t": "CSIR UGC NET december 2026 admit card out at csirnet.nta.nic.in: Direct link to download h",
+   "c": "Admit Cards",
+   "d": "2026-12-12",
+   "s": "India Today",
+   "x": "Reported by India Today. Open the link for the full notice.",
+   "l": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNV1B0NUE2TjhRQkttZGtZZnVIQVR0dlg3RElnQzBqSnV0elZCSDNwdGlUX21PckRXVXpqNWtoT1gyRDd6RXB5Y09OeHo5cTF3Uk9EbWRNR0hqWHp4VTJnS1gzREVJTk1VUlZnd0VBRnFoOTZORXRKNUp0OHNEYkpOb2FIb0hiLTFSNWxianlpaFFENjc2bHBXTXVsblh4anp5SEljdGN5dnNOOW9HYlhpanBEQk9wY19MTGZLUWppRE1SUEkzeEE5Si1Ya0FZSXJyaDliTVV0N3MwajM0MndCLUxmZG5LbnlfcEE?oc=5",
+   "n": 1
+  },
+  {
+   "id": 497502019,
    "t": "CSIR UGC NET December 2026 Admit Card Out for All Exam Dates; Check Subject-Wise Schedule",
    "c": "Admit Cards",
    "d": "2026-12-12",
    "s": "Telegraph India",
    "x": "Reported by Telegraph India. Open the link for the full notice.",
-   "l": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPc0d1SXNCNk9nRjRXWDl2Q0sxeVJmck5HUGNIQkhoWThhNFAxX25DcFlZRGxldUYtNDJoQW8ydklaa01uRElGR2NRZEFGOWZrN0JGX1MtVU5NS25EU3BEMm02WlJDZ2Z6blA1RGNxcTBJWGVaSWtkUHNHTXUtZnhYU19iaFdjeldPUVdNS2JDYS15UVRDUnNERENNYkFsdEoweU81V3U3N0o3R08tdkgxa2JzYTNmenpKR2lsVXRwd0c1MDhsb1dQaEJyNWx3Zi1ObVFnYzJId2MzWi020gHcAUFVX3lxTE9zR3VJc0I2T2dGNFdYOXZDSzF5UmZyTkdQY0hCSGhZOGE0UDFfbkNwWVlEbGV1Ri00MmhBbzJ2SVprTW5ESUZHY1FkQUY5Zms3QkZfUy1VTk1LbkRTcEQybTZaUkNnZnpuUDVEY3FxMElYZVpJa2RQc0dNdS1meFhTX2JoV2N6V09RV01LYkNhLXlRVENSc0REQ01iQWx0SjB5TzVXdTc3SjdHTy12SDFrYnNhM2Z6ekpHaWxVdHB3RzUwOGxvV1BoQnI1bHdmLU5tUWdjMkh3YzNaLTY?oc=5",
-   "n": 1
-  },
-  {
-   "id": 620216999,
-   "t": "CSIR NET 2026 Admit Card Out: Check Important Details Mentioned On Hall Ticket",
-   "c": "Admit Cards",
-   "d": "2026-12-12",
-   "s": "NDTV",
-   "x": "Reported by NDTV. Open the link for the full notice.",
-   "l": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcm9QanoyZUl4U25WTEZYamh5SGExeWZDVmRLb1k0dXFKZlVmQWlTV21ucUFiZzhOX0ROc3FSRUhHdUZfSUNyOGFOcFZKa29sSktjNmI1WlR3cjFjYzRKaHh2SFhmWkY2MEZjcjlWTmFHWWpBRFA3emlGZ2cwRTBSODRPUDY5U3pmb1VfN04yNVBubmFycEI1VFNQbkZCVUoyRmNYcy1JdmZJX0NvTXVhUXNnaGRPYmFRc3lrUE1n0gHGAUFVX3lxTE5vbU5rUDU1SkNVQ2taY3NmczdxSjVseWIwYjE2RjJlbjNqRWIzRmFnZEdocVhiRUhFZU9DQXVEWlVYZklzUzJ4Mnhidk13V1VQWXhIT2lXc055Q0drOTRFQzE0ejJiZUE2aUNIODdmbmZlRDBsLXpyQy1LVlhrQVAwZ2gwRENmaVhlT0ZPNXgtRjRDak45ckpLMDM0WnFuS0NwTzYtaklURTN3R1VCcTZmN0FZZGNtYWFKdWQ0OWpXcDdOTzFtdw?oc=5",
+   "l": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZXVydmctM0FLZGxUVXVoQU02ZncwOUlaOVVodDNBUDRmMTI5a1A0VlZmbHZDQjFMcktaQXNDMHZJMEJmQm1zUjQ2VHJUM19hNGo1RlcycG1MS3dpQnl5UUhGaDJXWFdOand2Y2UwemFFOHlRVWEyUDJCUWNhVVJrRWlidXFhT25WS2VCQ1J2VjMyMmRMLUg4WkFNVzdVOGdPMFhxUFdaZ2RkRGt6ejhXenpSSzVtSEF3RFNyUkNmNE9VT1FJU0ZaNnBRakZIbVQtcDVxSlNIUdIB3AFBVV95cUxPc0d1SXNCNk9nRjRXWDl2Q0sxeVJmck5HUGNIQkhoWThhNFAxX25DcFlZRGxldUYtNDJoQW8ydklaa01uRElGR2NRZEFGOWZrN0JGX1MtVU5NS25EU3BEMm02WlJDZ2Z6blA1RGNxcTBJWGVaSWtkUHNHTXUtZnhYU19iaFdjeldPUVdNS2JDYS15UVRDUnNERENNYkFsdEoweU81V3U3N0o3R08tdkgxa2JzYTNmenpKR2lsVXRwd0c1MDhsb1dQaEJyNWx3Zi1ObVFnYzJId2MzWi02?oc=5",
    "n": 1
   },
   {
    "id": 898620674,
    "t": "GATE Admit Card 2027 - Release Date, How to Download Hall Ticket",
    "c": "Admit Cards",
-   "d": "2026-12-11",
+   "d": "2026-12-12",
    "s": "Careers360",
    "x": "Reported by Careers360. Open the link for the full notice.",
    "l": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5wU1FVVk5pTGVyaVZQc0FzRVVuZm0yZ2tBYmxuUHlTMXVjYm41OHppbTl4bk11S2VPckZFbVpNTWZyZDA4SDhYa0xyVDc0bXpKSS14Z1d2MTJyN0J2QzRoV1RWVFhfU3NiWXA0?oc=5",
-   "n": 1
-  },
-  {
-   "id": 671821626,
-   "t": "CSIR UGC NET December 2026 Admit Card Released: Direct Link, Steps To Download",
-   "c": "Admit Cards",
-   "d": "2026-12-11",
-   "s": "NDTV Profit",
-   "x": "Reported by NDTV Profit. Open the link for the full notice.",
-   "l": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWHFYNzhSRC1Wb2dDTFhnN2tySWQ4OFVBREo2MDhncmVDazM5U0ZPamU0RVhMRDMwWlljTEc1UEg4WVc4eXhUVFZibF9xbjJ1M0dzQ0JkclhJLXJnZlRSUGZVdjdtNFdUTWpYWFRVWmlhVUpGMnZoTHlnUkZiOFhfNWx5cGU3cmstQ09EeUtxcFFIaF8ydUREeFpXT1pQRm0wdGZyMlZRaXdtSC1TT0ExWkRKRHFxM0tnUE94eTJHYw?oc=5",
    "n": 1
   },
   {
