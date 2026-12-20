@@ -1,22 +1,6 @@
 {
- "updated": "2026-12-19T18:28:40+00:00",
+ "updated": "2026-12-20T00:33:30+00:00",
  "items": [
-  {
-   "id": 201,
-   "t": "ISRO ICRB Scientist/Engineer \"SC\" (Computer Science) Recruitment",
-   "c": "Jobs",
-   "p": "Urgent",
-   "d": "2026-12-05",
-   "posted": "2026-11-20",
-   "s": "ISRO Centralised Recruitment Board (ICRB)",
-   "y": "4th Year",
-   "k": "ISRO-ICRB",
-   "x": "Official ISRO ICRB recruitment updates for Scientist/Engineer \"SC\" in Computer Science (Advt. Nos. ISRO:ICRB:02(EMC-CEPO):2026 and ISRO:ICRB:03(EMC):2026 covering 175 vacancies across Electronics, Mechanical, and Computer Science). Candidates with B.E./B.Tech in Computer Science & Engineering can check CBT exam schedules, Computer Science 003 updates, and interview screening lists on the official ISRO portal.",
-   "q": "B.E./B.Tech in Computer Science & Engineering",
-   "v": "ISRO Careers & ICRB Portal (isro.gov.in)",
-   "l": "https://www.isro.gov.in",
-   "pyq": "ISRO CS 2023 & 2025 PYQs"
-  },
   {
    "id": 203,
    "t": "NTA Joint CSIR-UGC NET Dec 2026 — Exam City & Admit Card Portal",
@@ -137,20 +121,6 @@
    "pyq": "GATE CS Reference PYQs"
   },
   {
-   "id": 213,
-   "t": "ISRO ICRB Scientist/Engineer \"SC\" (CS BE003) Interview Shortlist",
-   "c": "Results",
-   "p": "High",
-   "d": "2026-12-05",
-   "posted": "2026-11-12",
-   "s": "ISRO Centralised Recruitment Board (ICRB)",
-   "y": "4th Year",
-   "k": "RESULT-ISRO",
-   "x": "Official ISRO ICRB roll-number shortlist PDF for Scientist/Engineer \"SC\" [Computer Science] [BE003] candidates shortlisted for personal interview. Check your roll number and interview call letter instructions.",
-   "v": "ISRO ICRB Results & Shortlist PDF (isro.gov.in)",
-   "l": "https://www.isro.gov.in"
-  },
-  {
    "id": 214,
    "t": "NIELIT ITL / Basic Computer & Certification Exam Results",
    "c": "Results",
@@ -177,6 +147,26 @@
    "x": "Official Smart India Hackathon 2026 portal guidelines and problem statement themes (Smart Automation, AI/ML, Cybersecurity, Blockchain, MedTech, and CleanTech). College SPOCs and shortlisted teams can track grand finale updates on sih.gov.in.",
    "v": "SIH Official Portal (sih.gov.in)",
    "l": "https://sih.gov.in"
+  },
+  {
+   "id": 637692984,
+   "t": "ASRB ICAR Technical Assistant Cut Off 2026: Category-Wise Qualifying Marks and Previous Ye",
+   "c": "Jobs",
+   "d": "2026-12-19",
+   "s": "PW",
+   "x": "Reported by PW. Open the link for the full notice.",
+   "l": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPLW5vZ3ctdWZDcjFaS0RQNUN3X1BVcTNxSHloQkFLYk5TYUtLa1ozdl9sakUzd1J3Nzl3M2UxMW90WGdJMXI3Ql9mRGtvTWo2MlJiaFhsZmN5cTdxMTd0ZHJzaUJyZE5sUERuSTdnMzZEaldiT0dmYi1wZWNBdnM2Zw?oc=5",
+   "n": 1
+  },
+  {
+   "id": 228474584,
+   "t": "AI erodes entry-level IT jobs",
+   "c": "Jobs",
+   "d": "2026-12-19",
+   "s": "The Express Tribune",
+   "x": "Reported by The Express Tribune. Open the link for the full notice.",
+   "l": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB0Wm1zZ01pQzBnZWRISmJyT3dOTDRtb3lHTHk2eG5DVlc4a2F2bWVRcy02QXo0MjVKR25lbWptY0VyMS1nb1l4TDVSVTFEQTFXWXRBZ3BfZEhSeFluZlpCSFZGZTB1d0tTOGdiLWlzRDJseUhE0gF8QVVfeXFMTzQ5T21sWWdZUG9ZazA0a3BjUnZMY1lBQTJmWkNtU3V6Rmpvd2hKOGtkamRXRk13TXhCaHozalJlTnpsY1pEVGp3MGhIbGZFMkh5X2I3ZHF3dmlkcU5XanhVZU43XzZvbXRJbklSSXAzTVJVcWVrVDRlaXFlLQ?oc=5",
+   "n": 1
   },
   {
    "id": 392762648,
@@ -219,23 +209,43 @@
    "n": 1
   },
   {
-   "id": 307042428,
-   "t": "JIPMER Project Technical Support III (Neurology) Recruitment 2026 – Apply Online",
-   "c": "Jobs",
-   "d": "2026-12-18",
-   "s": "FreeJobAlert.Com",
-   "x": "Reported by FreeJobAlert.Com. Open the link for the full notice.",
-   "l": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPREtXRkVIUWM2VjdHV19iU29ucFoyOUdZWEtGRXlXb0pvalBaMlBXMm9wdXZNSm9XeHdEWHJObVhrQ3RjRE4xMjIxN2Yza0NJVU83OFBpSzB6a1hSODQ4bWFuX1pIUERXcXAyTllOM1dKLWRDZ0o1UGphN3NvcWp5TXZTNTMyVUl6NVF0RUtxWlVZUl8ySEh1eUN5dkhlMFJo?oc=5",
+   "id": 81779823,
+   "t": "GATE 2027 Admit Card Release Date to Be Announced By IIT Madras",
+   "c": "Exams",
+   "d": "2026-12-19",
+   "s": "Careers360",
+   "x": "Reported by Careers360. Open the link for the full notice.",
+   "l": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQOUpnbGNGRWhLWU5vcThlQW93MlBmN3dXNGdoUGxlVFlkT3lhWXAzNjdFeGloZ1FTSHVjcFNKQWpYMGtlcURSTDRfWUFkN2ZmNndVR1d6MHdvOHhvajFHQjUzdFdvLTIzMDY4eHhiQ1RVXzJJaVFteDVRY2EtcDRqSmg4SQ?oc=5",
    "n": 1
   },
   {
-   "id": 380497481,
-   "t": "1Password employee falls for fake job interview, exposes company data",
-   "c": "Jobs",
-   "d": "2026-12-18",
-   "s": "India Today",
-   "x": "Reported by India Today. Open the link for the full notice.",
-   "l": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOeS1NRmhBNlNkR0s1ckl4RXZVb0NYVEx3eUtEdzY0YWhLZUxTUWtmdVZuUkJsUFFEdUE5dlhWaW9ULXFQaEJrR3dwMU9hc0dhOU9PWFI5ZWprQzc3QkpwTEJkSmhKY211R3BTaGVJSHQ0LUlkZ1EzYTB1VkNhb0lJQUJKRk1fUHNicEJKNDJmOWZFTWlYX3BkSE8xMXFJZnZKRDR0UFU3QUN4VFlLRHl2OTRyU2RBV25SOHh4eVQweEN2U2I2YmY3NkZwdHRVUzFyc0xSaWp30gHWAUFVX3lxTE55LU1GaEE2U2RHSzVySXhFdlVvQ1hUTHd5S0R3NjRhaEtlTFNRa2Z1Vm5SQmxQUUR1QTl2WFZpb1QtcVBoQmtHd3AxT2FzR2E5T09YUjllamtDNzdCSnBMQmRKaEpjbXVHcFNoZUlIdDQtSWRnUTNhMHVWQ2FvSUlBQkpGTV9Qc2JwQko0MmY5ZkVNaVhfcGRITzExcUlmdkpENHRQVTdBQ3hUWUtEeXY5NHJTZEFXblI4eHh5VDB4Q3ZTYjZiZjc2RnB0dFVTMXJzTFJpanc?oc=5",
+   "id": 21868710,
+   "t": "CSIR NET December 2026: NTA Extends Registration Deadline Till November 09; Apply at csirn",
+   "c": "Exams",
+   "d": "2026-12-19",
+   "s": "Shiksha.com",
+   "x": "Reported by Shiksha.com. Open the link for the full notice.",
+   "l": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOd082LW9jdnRBVlBnTVJ3b2xOUFY5TERBWlprVnNzR2IyTkg5bW53clVFYTl3SEczOXhCT1Viakpoa2FOZ0FJa2xjRU9QOUIzaWtGeV95QldyUEZRS2t4UzVZbEo5TTZGWnlTRXNXbDdtTWR5REZsNkFrLVF4Z3JlR1hFYjR1VkdTX1ZQUlFzbWticUhFd0lFSlg0dExIWFZTaDRhVFVRUVVQOWQxLUpiQ3FDS1EzYVV1UkxjZE9FUUNJVzVJMUcwV2xUUWlPcThVLUVsS250MG45VktsOXFRLXRha2RQSFZpUEs3UlBXYw?oc=5",
+   "n": 1
+  },
+  {
+   "id": 111522937,
+   "t": "NTA extends last date for UGC NET December 2026 exam applications",
+   "c": "Exams",
+   "d": "2026-12-19",
+   "s": "News On AIR",
+   "x": "Reported by News On AIR. Open the link for the full notice.",
+   "l": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNamthMDN1ZDhnRjhkd0hjaUZhUnhBcVRYbEsyRkRJeXU4WnN3TGZFZEV5TzRia1hfQzRzdjI1RWVEYXZETW5Held1Q0tVemE2cXlWWENpZy04TFFjMy1vNlN6THFqbjFTay0zTFdoR21pSzh0bUVNelAzejlRY3NPZzFWS3hYaTM2RkljWXJxQVNmQlpmSEE?oc=5",
+   "n": 1
+  },
+  {
+   "id": 16235412,
+   "t": "Punjab Master Cadre Recruitment 2026, 5051 Posts, Subject-Wise Vacancy",
+   "c": "Exams",
+   "d": "2026-12-19",
+   "s": "Adda247",
+   "x": "Reported by Adda247. Open the link for the full notice.",
+   "l": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQmtMV1JmMkFHMW5TM1FVcWdTOVI5eDlTdllRR3BWdG5kWU1uOG1qQzE3U3hjY1lsZEtndmxqYmtpR1BUQ0luQUV0TThuWEJ3UmJtSThvVVpYbGNuc3hWTmpRejhlRVAwVWd4cjZZMEk3d3o5d1pTcEVTZ2ZiTkdmajRBdHcwOGZ6VHRn?oc=5",
    "n": 1
   },
   {
@@ -259,46 +269,6 @@
    "n": 1
   },
   {
-   "id": 744126487,
-   "t": "CSIR NET 2026 December 19 Exam Over; Check Paper Analysis & Difficulty Level",
-   "c": "Exams",
-   "d": "2026-12-19",
-   "s": "Shiksha.com",
-   "x": "Reported by Shiksha.com. Open the link for the full notice.",
-   "l": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZXZBSzJnSm02dExraEtqV3NVbnl4Q0JSY2RRUVR5cThmQ1p2QmtBcW1xOVMzb1JSMDZBNEQ5YXFneHY1dUd6Q1R5MG93T2EzUHg1b183TXpiM21faXpYcEdBcV90dzA4UjAwRXdOX3JYR1BGNE1VNURGVDlFUW1YcE5aWjI4b0NnZ2paTUVaQW5DUVdsY3ZMT1k4VFFnX3QzTk84ekEyNG1QVkFubFlkdGZvNWwzLXFYWEJBREUtQXdrb2xxRnQ3MXZR?oc=5",
-   "n": 1
-  },
-  {
-   "id": 376432537,
-   "t": "CSIR-UGC NET December 2026 exam city slip released, check steps to download",
-   "c": "Exams",
-   "d": "2026-12-19",
-   "s": "Education Times",
-   "x": "Reported by Education Times. Open the link for the full notice.",
-   "l": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQV0lzRnNaSW5rcXRUcUkxVkxwbEFrU085VEFvYjctZkZLY1FHNXpTS1N0RjVLV3J5dFk3QXlMaFpfT2UwS2R6VlBQcXVwUEo3U3hqcFVnTjlOYWpjMjlLcnlzN2xHX1VrRnZURXVDSnVlLTR0NWlMclRQWXdxc0lpUEh4aWFFejZhd0EtS1dPTG5wN0J6N1FPdjdoVVZRU0c1MTVFckhkZkFUUU5uUnljd2xVdjNkMGVTYVBSNFF4UXpKd1JkUlNUNWxOeHRRVUhjS1HSAdcBQVVfeXFMTUpXR1lueWttRlhKQVhyczRvN1dTMmlaSnAwdDAxUXg3cTRfcUVhVU02VjFyMl9uZTZzT1ZfQm5JakMweVN3NWQ5Zm5FRkVrd2hvVDQ4V3pZZ29sTHFOWExORFExQzJzOVZSazVoeU9NVXozdXRQMVh3NmdiTEc2UWE5NFBlNHZYYk10Q3V4bnY0QjRpQmNkalluYVFoamFhY0dtNjRKQ3dtREoxTG9TMEV3cGpFMklqaC0tb1FFTm5hT2ttT1FrQmtGdlFISEE3ajVkSGpmSzA?oc=5",
-   "n": 1
-  },
-  {
-   "id": 435130251,
-   "t": "CUET PG Registration Date 2027: NTA To Open Application Window Soon, Check Lists Of Docume",
-   "c": "Exams",
-   "d": "2026-12-19",
-   "s": "The Daily Jagran",
-   "x": "Reported by The Daily Jagran. Open the link for the full notice.",
-   "l": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNVjFnc2pZQnBraDNhN3FxcUpiQnN1X016eEJOd3NPWEpOYjVDOGxBdDIwZjBJYTJzTVlOaWtwZ29BUDRDZFhldTRKcVZEbXhvc2F4OFhveU95bWJ6Q281OEpyTjE1aXVVSXZRYW9tbXdkYTl5R0JQM19VcFN6YTBJbXJMQXBXakwtNjg3bzFsUjJFNTY3WUxNamhHeWdyZmdMVWF5bXJZSDl2R2xzT2duS2tWMDhNMFJDQTN2b3UyaHRVa1c4aV9KbWYzakowYk9xRmFCRHpZdmtDSkhFNU1LYlF0d0gxVE96bmdqYjNHWlYzWVhMLXlN0gH-AUFVX3lxTE93ZkpKVFJyVjFObGhNVnhpQ1VPanF1QkFlalZpZE9xamFpREtjRHlqS1ZHSFlMZWNkNEIwOHVfS3pHRGRubkJ4QTFHWU5RZmtuUnp3NnZSampkbDFZTmdrTDB4aG15aFlVQUNCU2JKcEd3Vm03T1lhcFZ4YzFuQVlzSTU1bl84WS15TTV0NUVnVndUeGlzdFVwMldqNjRyU3pfWEN3b3lLWnJ6ZldnSFlad3N4RzhWczdteERhUVFodFdoa3h3YXBBMFBDczlJUzlPZ3dieER2YnZDODktSEROVlV3c09jQjlLa1ZvTmxDQWFrQnNYQ1B0YlZNMTBn?oc=5",
-   "n": 1
-  },
-  {
-   "id": 710474122,
-   "t": "CSIR NET December 2026 Exam Analysis: Life Sciences Paper Review and Good Attempts",
-   "c": "Exams",
-   "d": "2026-12-19",
-   "s": "KollegeApply News",
-   "x": "Reported by KollegeApply News. Open the link for the full notice.",
-   "l": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMW9LSEtVVkFxTFl2QzJ3RDhWVjBMOVpvZlZZLWtCRlB0dWcySDNCTVdITV9ZOUxUNU5PVEdpM1cxdGdDMW9SSERmQzBDNnYwLUhQNHpONFZDLS00ZDBjOHkwVnF2ck5rc3Y4b0xadC13TEJlZEdzVkxoS2VVZ2JyNzlEbUc2RjVLLXAyeU1aUHp0a3g5RXpiUU03TTRyX2c?oc=5",
-   "n": 1
-  },
-  {
    "id": 536038049,
    "t": "UPSC EPFO Reporting Time 2026: Gate Closing & Entry Rules",
    "c": "Admit Cards",
@@ -316,16 +286,6 @@
    "s": "NDTV Profit",
    "x": "Reported by NDTV Profit. Open the link for the full notice.",
    "l": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMmRPNDZhYkhCRVNFeHFYNnl2aU83enJzeWZQaUg1amRscUN5ZlIzdlNkRndub0tMVWZmZGxrTm54dVJSZFd2ZU1wQ3h4SDVhNm90TGlyYnVpUTZYRkFVYTJTUk5lTnNQcUlLMWkwMFZ0VVExeXhVeV9EbEdFWWxFYWdKeFh4OGtiNkQ1UUZvV3hmM0xSeE1aNl9sTm5YZ1pBNE0welBGS2R2dzdDWkdnUlROQWhZdktsNU4wMlhvUXNLSVZBNFhHREthMA?oc=5",
-   "n": 1
-  },
-  {
-   "id": 777026797,
-   "t": "JEE Main 2027 Exam Date (OUT): NTA JEE Session 1 Schedule Released, Where to Check",
-   "c": "Admit Cards",
-   "d": "2026-12-19",
-   "s": "Careers360",
-   "x": "Reported by Careers360. Open the link for the full notice.",
-   "l": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5IVVU0ZnJhUU5WdXR3WTRvQ0RZMkNvMTl1MGlUbC1rV2g1NDBYb1hBcXprWWFBOEhKeEZMd0NZWUtyZmJGdDMtMG1HcTlfeG40OHZsT1NDTlpyNmNLTFRmZzF3ckZieHFDWTY4ZTNSMUI?oc=5",
    "n": 1
   },
   {
@@ -356,6 +316,16 @@
    "s": "PW",
    "x": "Reported by PW. Open the link for the full notice.",
    "l": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZjg0UWFjMzROdC1uX2g4Nk5pejVycHdDd1otTEhYWC1BQ1dyZ001T3ZUaGUtQjB2Sm5mMkUza0RDM2pIb28tOVpGNmdzM2EtUUZjc0tZMWJRYmQ1RUlaQjFWajhpSUdveXVDSnVuOXVDWTdZQWVzVFVRQmlQZTBZTUx3?oc=5",
+   "n": 1
+  },
+  {
+   "id": 43892187,
+   "t": "PSPCL Technician Admit Card 2026 Out, CRA 314/26 Hall Ticket Link Here",
+   "c": "Admit Cards",
+   "d": "2026-12-17",
+   "s": "Adda247",
+   "x": "Reported by Adda247. Open the link for the full notice.",
+   "l": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1FcDQzWG9ZX21KWE5nYmJCODhvY1JwcEdCM3dZNlFNNkhIOXdBZmtpTWVIbUpVeENISXdTb05SaDZTcHBoRzNsVVVoSzZLY19NamlLR0NIaEMwdWdCSnp6d3duRFNadnRwVHNvbDFFc2dkY05rdkxPdkpVd1k5QQ?oc=5",
    "n": 1
   },
   {
