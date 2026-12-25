@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T22:32:02+00:00",
+ "updated": "2026-12-25T04:52:21+00:00",
  "items": [
   {
    "id": 203,
@@ -90,22 +90,6 @@
    "l": "https://indiaicpc.in"
   },
   {
-   "id": 212,
-   "t": "NIC Scientist \"B\" & Scientific/Technical Assistant \"A\" Recruitment 2026",
-   "c": "Jobs",
-   "p": "High",
-   "d": "2026-12-10",
-   "posted": "2026-11-12",
-   "s": "National Informatics Centre (NIC / MeitY)",
-   "y": "4th Year",
-   "k": "NIC-SCB",
-   "x": "National Informatics Centre (NIC) official recruitment notifications (Advt. No. NIC/SCB/2026/1 for Scientist-B Group-A, Level 10 Pay Matrix ₹56,100–₹1,77,500 across 243 vacancies, and Advt. No. NIC/STA/2026/2 for Scientific/Technical Assistant-A) with GATE Paper Code: CS. Eligible degrees include B.E./B.Tech, M.E./M.Tech, MCA, or M.Sc. in Computer Science/IT.",
-   "q": "B.E./B.Tech, M.E./M.Tech, MCA, or M.Sc. in Computer Science/IT (GATE Paper Code: CS)",
-   "v": "NIC Recruitment Portal (recruitment.nic.in)",
-   "l": "https://recruitment.nic.in",
-   "pyq": "GATE CS Reference PYQs"
-  },
-  {
    "id": 214,
    "t": "NIELIT ITL / Basic Computer & Certification Exam Results",
    "c": "Results",
@@ -120,18 +104,14 @@
    "l": "https://student.nielit.gov.in"
   },
   {
-   "id": 215,
-   "t": "Smart India Hackathon (SIH) 2026 — Official Themes & Guidelines",
-   "c": "Hackathons",
-   "p": "Normal",
-   "d": "2026-12-10",
-   "posted": "2026-10-09",
-   "s": "Ministry of Education Innovation Cell & AICTE",
-   "y": "All Years",
-   "k": "SIH-2026",
-   "x": "Official Smart India Hackathon 2026 portal guidelines and problem statement themes (Smart Automation, AI/ML, Cybersecurity, Blockchain, MedTech, and CleanTech). College SPOCs and shortlisted teams can track grand finale updates on sih.gov.in.",
-   "v": "SIH Official Portal (sih.gov.in)",
-   "l": "https://sih.gov.in"
+   "id": 190259054,
+   "t": "Trump’s job protection push puts Indian IT in focus as Nasscom highlights US economic gain",
+   "c": "Jobs",
+   "d": "2026-12-24",
+   "s": "Business Upturn",
+   "x": "Reported by Business Upturn. Open the link for the full notice.",
+   "l": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdU5hYW91UDhaVDRVT1cyUmlvOFJFRFliYlZFRWVhQlpra2x2TzVINEN0VExXaUg1b2dFaWhEMW1PRUJmRFA3YjZYWENzSmcxUXM5X3AzS2xUd0xpbkEtX1d1YzUzYk9DaWRWalRMM0dtLUEtN0VsRDZGaVZRUTM0NFg4b1dmNXBCQTQwX1pkSXZ0ckU5V04wdkJDRzRaempqeXQwd2VVQ0gwUUZ1TTZnc3BnOE1lMzBqckN5VTBmVC05dm8?oc=5",
+   "n": 1
   },
   {
    "id": 133749001,
@@ -141,6 +121,26 @@
    "s": "Career Power",
    "x": "Reported by Career Power. Open the link for the full notice.",
    "l": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1oakNwV2UyOEI1MGpENlB2dFpMOE1rWk9RTWsteUNFOUVfRjdXbE5ndldSNllQTWpRZlNJaEdzQ21nVVM0U0Z1djI1aEtNZzd5YTQ0UHlTREZpX3dSQzh6dVNkNlJLdXdnTENWRm5KejM4cW8?oc=5",
+   "n": 1
+  },
+  {
+   "id": 207056275,
+   "t": "AI Impact on Indian IT Sector Jobs: Government's Official Update",
+   "c": "Jobs",
+   "d": "2026-12-24",
+   "s": "Asianet Newsable",
+   "x": "Reported by Asianet Newsable. Open the link for the full notice.",
+   "l": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbzFNSnh1cFNrd3VRREZPM0gweHp4ZXo5LW52d0ZVV2N3NG12b0hlclAtU3ZneHZKRlk5OGdjYUVIVmNiMS0tTXQwQjBISDM4d3JTMl9laUlHb2t3WGVEQVJqanBXNHVkcFlpNTRXLWRISV8yTndwVmFjb0dqTXd0ZXRMb29oMDBxRU1JcjZTRVY3T3hnalk4RTBZXzRzUkhVRE1KQ05XOWRwOE83ZlZNVkhlZjZSeXJGTnBac05qcWlDOGPSAcgBQVVfeXFMTXFqQ1NsU3IxR09hX2FWOWVKNS1FN3VoNmtNSUU2UXdKRGh4NG1hamVXVnhCSU95RFVjM0Z2aGVONXJURnhlYUYwazV0VjFPX3pocnBxZ3hiQnJoQ0s1TW9vbFlxSEh6YVliakpxOWtua01GbTFZTVRnUjF0RmpfcnpCQ081T3BuTUQyUTBPUHk1RHpvNlFJMndDTG1UT2t0QXpiY3lkemxsUFpPZnc4OG9aMThWRF9CMVJiTFFLc1lhNHR5LTFOUjk?oc=5",
+   "n": 1
+  },
+  {
+   "id": 449033728,
+   "t": "Artificial intelligence poses job risks for junior IT engineers and customer support staff",
+   "c": "Jobs",
+   "d": "2026-12-24",
+   "s": "Lokmat Times",
+   "x": "Reported by Lokmat Times. Open the link for the full notice.",
+   "l": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQLUFCZkZzSEgwT2NUM1FZVHJXVVBvWFhoX0hwZE45ZEkyNF9YOGR6V0ExdnB4ODR2VDNYY3B0MjZsVmdnaERJdWtVMl9pNTlpS2REY3dXdHMtNGUzS3VqRHU1R2h5SGprMXB6eUpGNEhWWmNkRHhOMW5Oc3dSNW9jYU1Qb0lVZEpDSXdzbV9XdVRJWG5Sb0FXcTZJSXptZlBoZU5SdktWMjNtZzh2VXI5TzJ5Q25rWm4yVnpJRDdNNkJKVE1nZWtia3RWLUJzTHMwTVRuSlNwMWQ3cEZpUHhISGN0bC1LamZo0gHuAUFVX3lxTE1iZmxSTUs3dFFDY1NRbzhxUENCc1B5NjNjZjd0YnB0aEg3QlEyUVJWM3RMSWlscVRZdFlmM3lEUlBQM2pqT2lBMVZrQjVoNEhJQ2hFelI1V0I5bjZ3R2pGMjUxd1dHcjlVSWZ1UzZ5MkVvRkpvSUFXTnRNX1ZaYmxVVzBSOXVxVEp2cXRQYllmWi1DUkxVekdUQXRRdk54WG0xVF9CSmkxaklERmRkcERDVVZFTmswRW9VUk5FSHBvelhkc2x3NzRXYjNyWTRXQ3BFSVgzWXRNU25jdFBNZjA1dUwyb3ZOZnB1RFV6aUE?oc=5",
    "n": 1
   },
   {
@@ -164,63 +164,43 @@
    "n": 1
   },
   {
-   "id": 74860151,
-   "t": "TGPSC Technical Apply Online Date 2026: Check Direct Link, How to Fill Application Form, E",
-   "c": "Jobs",
-   "d": "2026-12-24",
-   "s": "Jagran Josh",
-   "x": "Reported by Jagran Josh. Open the link for the full notice.",
-   "l": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQeGE3bjh5NC10ZnFybTNmSloycWdLN3UwZk81Q0tKRUhIdEdmZEt0Y1BnTTBTNVVleVJjd2JwSEtlQmdZMHhxbGhHZHRFaHhBTmN5VGd3STRUMkdvbDI3NjY4QjE4UG1waXo4YUNjWW0xQjYxNEI2MFB4dmRjeTlIQzhOcVJFTUUyLXRtTTB2Nk9qQ1JSazRaQVBHeGl2RWxJaXliWGRQY0tZSFp0d1c1cVM2dVJranVUYTJ3Uk1neDRNaTFveFdQbEtLQUpDa0p3Zkk5Tm5Lb052bUU0YTMyOXViUkxvQdIB5gFBVV95cUxQeGE3bjh5NC10ZnFybTNmSloycWdLN3UwZk81Q0tKRUhIdEdmZEt0Y1BnTTBTNVVleVJjd2JwSEtlQmdZMHhxbGhHZHRFaHhBTmN5VGd3STRUMkdvbDI3NjY4QjE4UG1waXo4YUNjWW0xQjYxNEI2MFB4dmRjeTlIQzhOcVJFTUUyLXRtTTB2Nk9qQ1JSazRaQVBHeGl2RWxJaXliWGRQY0tZSFp0d1c1cVM2dVJranVUYTJ3Uk1neDRNaTFveFdQbEtLQUpDa0p3Zkk5Tm5Lb052bUU0YTMyOXViUkxvQQ?oc=5",
-   "n": 1
-  },
-  {
-   "id": 426187126,
-   "t": "KUDSIT Technical Assistant Recruitment 2026 – Apply Online",
-   "c": "Jobs",
-   "d": "2026-12-24",
-   "s": "FreeJobAlert.Com",
-   "x": "Reported by FreeJobAlert.Com. Open the link for the full notice.",
-   "l": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOVpvbndpLU1nU3g1SC11NFdZbXRyV18tLTdYZVFfeExmWG9RemVJcGUybkNobTdsRE9xajF0ZV9MVXE3aTljRXZDNzNWZ2RuMFVVWXl0S0VQYUlTTjZ0SXgtVzNVcm5LUVJpMnEwXzlseWZBbFNLTUh4TWQ3M2FjWEJrUHpXcjVoRU1NNk5COEtzdXc?oc=5",
-   "n": 1
-  },
-  {
-   "id": 63664766,
-   "t": "AIIMS Delhi Project Technical Support III (Radiology) Recruitment 2026 – Apply Online",
-   "c": "Jobs",
-   "d": "2026-12-24",
-   "s": "FreeJobAlert.Com",
-   "x": "Reported by FreeJobAlert.Com. Open the link for the full notice.",
-   "l": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbmV3RWlXbW5YeTM5ZjdfQkZyb0EzakRSSHRaTDR4X0hoZjFXbnZTQ1RIcDJsSC1BdEZ6TVVCSHZidnFGSWFZUy13Z1hHcmJvbkxoVlBuVHp5OVJscU5xbDdvOTg3QVprbEhxYVpKYTduUm9tWUFiVlEyRnFTM19rdThGRVlmODI5OWtQUVd6bWhGLVNDQUZibTJia3o1cnhRVm9fWDltRVE3U3R5NXVYZzBVX3k?oc=5",
-   "n": 1
-  },
-  {
-   "id": 81779823,
-   "t": "GATE 2027 Admit Card Release Date to Be Announced By IIT Madras",
+   "id": 340104983,
+   "t": "GATE 2027 Admit Card Date: IIT Madras To Release Hall Tickets Soon, Check Exam Dates",
    "c": "Exams",
-   "d": "2026-12-24",
-   "s": "Careers360",
-   "x": "Reported by Careers360. Open the link for the full notice.",
-   "l": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQOUpnbGNGRWhLWU5vcThlQW93MlBmN3dXNGdoUGxlVFlkT3lhWXAzNjdFeGloZ1FTSHVjcFNKQWpYMGtlcURSTDRfWUFkN2ZmNndVR1d6MHdvOHhvajFHQjUzdFdvLTIzMDY4eHhiQ1RVXzJJaVFteDVRY2EtcDRqSmg4SQ?oc=5",
-   "n": 1
-  },
-  {
-   "id": 366590214,
-   "t": "UP TGT Exam Analysis 2026 Out (23 December), Check Paper Review and Difficulty Level",
-   "c": "Exams",
-   "d": "2026-12-24",
-   "s": "Adda247",
-   "x": "Reported by Adda247. Open the link for the full notice.",
-   "l": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeDBjNlpOakJFc3RnNkJieVRoZXd2RnhoSnVRUFFHTWt0OHlhUG8xSGtHOU43d2hTNnVMZlVBQ1JKWkZxR1N3S3BZME5xYTU0T05BQ1E2a2QzM25oaFBKVzE1M1JSblc2WlhxdVBZNUhocXpFRFVCQjYxLUdPbEc1UFBwOVRLa1k?oc=5",
+   "d": "2026-12-25",
+   "s": "News18",
+   "x": "Reported by News18. Open the link for the full notice.",
+   "l": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWVdkanhTc1NnYlF6N016a3R5d2pQRUVZQXh5MDRPQkNVeHh3RGxGN0tSQzdBeDk3TEVzckpKWXRQaHVTS1QxaFpKMlBQTkJPVXFwSFh2ZWJyZWk2NFBCTTQyMlVuTUlFOEJvSzNZYTNyLW5yNHIwU3dHY3RsUmZ0UFRPNG1TclQ5bFBOd0dIRHQ2ZC1KclJaLU9nZnN3d3BaNXpiZmxldVpMTEJWREVrQnVKeWtLajVyQS1oUUJ4dGtvbmhDdjVyMGFjOGVfOTVDU2fSAdcBQVVfeXFMTk5FVHd6a2U3OEVGUW5ST0hMMWpMRURNNXR4MW5nWVd6T0lLbUp3bUhTeXNOb2YwUXlQN1dBQjczaDB4Yi15VzhmTTB2ampuYVU3ZFEtNXdpcGtHdmh4Wi0yRVQ4UmNQWlVhVUh4T08taS1oSlZaS2tXcHRNR0E0MHF2LXYyUjlwQzZxdFNzNUNlaC13Vnp6cUE1UFpXMnVvLUxUeUlDeHlxWnpyeEdBeEY1YnNfX3VKd0lHX0tmYVZOaGZ3SW8xX3BFbFNmbmVXbkZrS184d1k?oc=5",
    "n": 1
   },
   {
    "id": 378622131,
    "t": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip",
    "c": "Exams",
-   "d": "2026-12-24",
+   "d": "2026-12-25",
    "s": "Adda247",
    "x": "Reported by Adda247. Open the link for the full notice.",
    "l": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNWFvcDZJUE1tMFJiV05rMUJwRGpUdHppMUNoWlhFYTdDRTBYY0xnMWJCM2JnS0NjR3hLM1pjbkhmaDFiSXQyQk5LQTh5U2hINmI3aWMwQV9FQUQxYkl3eUJPQ0g3S011LTNBeTRZM0pFaWY0RXVSdmIzRTF4MGR6cGd3?oc=5",
+   "n": 1
+  },
+  {
+   "id": 366590214,
+   "t": "UP TGT Exam Analysis 2026 Out (23 December), Check Paper Review and Difficulty Level",
+   "c": "Exams",
+   "d": "2026-12-25",
+   "s": "Adda247",
+   "x": "Reported by Adda247. Open the link for the full notice.",
+   "l": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeDBjNlpOakJFc3RnNkJieVRoZXd2RnhoSnVRUFFHTWt0OHlhUG8xSGtHOU43d2hTNnVMZlVBQ1JKWkZxR1N3S3BZME5xYTU0T05BQ1E2a2QzM25oaFBKVzE1M1JSblc2WlhxdVBZNUhocXpFRFVCQjYxLUdPbEc1UFBwOVRLa1k?oc=5",
+   "n": 1
+  },
+  {
+   "id": 849972252,
+   "t": "CUET PG 2027: UGC drops 43 papers, introduces new 3-year LLB test",
+   "c": "Exams",
+   "d": "2026-12-24",
+   "s": "EdexLive",
+   "x": "Reported by EdexLive. Open the link for the full notice.",
+   "l": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPT0dnZjVoVkpNOXJUOV9LTDZWUWxwbC1KZGZxSE1jOUE1VXMtRWZ0cjVWQU93ejI5UG9xM05WYlFtNkFRZU5ycmhVejE3Z2o1czZyVmMwaHNXakZNVlhsU0d6S1YyMHFaalZhdEhxQzdGVEtDU1BibVZTSlAxZHo4S0laZ2hvZ05PNUFfR3F1SmRrT0NidWwwQtIBpgFBVV95cUxPQnAwczFVS21HNnlnNVBhVE9yaE8xVTZSMFVwaTVUYlhoVWlBbnNwRjdiQ1JOV2tIcVRPdDRHU2xveU4tT0xwaFBLTG1JaVRLM0NJYWFSWGJTSmtUR1dXdXhtUXhpS0dFMHhhSzNFS29IZGJVS1dsdE1ianotb1lldS1NX0MzVy10aG9hcks2UUtjZHBrVUJrNEVkZmtLQ0dHc0xHWGFB?oc=5",
    "n": 1
   },
   {
@@ -234,23 +214,13 @@
    "n": 1
   },
   {
-   "id": 767101620,
-   "t": "Assam SLET Exam Date 2027 Announced, Check Paper-Wise Schedule and Timings",
-   "c": "Exams",
-   "d": "2026-12-24",
-   "s": "PW",
-   "x": "Reported by PW. Open the link for the full notice.",
-   "l": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBDYUU2cWRJMzdXcDctWmVPb2U4RlIwbFVjMlExQnhPUlVGUEhGeWYtMURVMzVrT2dYcTZsdVB1dzdLOG9hTTJhZms5RGtNQnNKR2JIb29kbHBQNm5CdTFnVExGdWdhbHdYNi1Z?oc=5",
-   "n": 1
-  },
-  {
-   "id": 314752770,
-   "t": "UPSC Principal and Vice Principal Exam Date 2026, Time Table",
+   "id": 51621957,
+   "t": "UP PGT Apply Online 2026, Registration Link and Fees, Last Date Today",
    "c": "Exams",
    "d": "2026-12-24",
    "s": "Adda247",
    "x": "Reported by Adda247. Open the link for the full notice.",
-   "l": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNajhILTlZOEhkbjREOUlidUFWTHJtMkJJeWJfbWtqQVJqc2pXQ0U4YlQxeHZoQ19YLWhNVDk1aE1kaEJpUE9wYS1YdmtrRmdQR3NIaXVlOU9xVTN4d0lUZUNrd1ROa1ppTnJGUkh3ZVYwcjdRVWxZZXhlOWNjd0QxdTFubGpOdXozN3lCQ1B5dFlCU3RTc2l0eWVB?oc=5",
+   "l": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBRTWZxUXJjazNHeUdJMU9KdTloT1RqbXRkaUtKd3pRaW9KS2NRcFZNSnNsUk45QzlQNUZoMlZ1RlNtTmQ4ZFZVWDllaTVjRDhLdTBKRGZlMTZBMDBZMVFRNUd4eTM5NXFtLVNtU19oeDhCTEVoSlJ3?oc=5",
    "n": 1
   },
   {
@@ -334,6 +304,16 @@
    "n": 1
   },
   {
+   "id": 502562195,
+   "t": "NTA to release UGC NET December 2026 provisional answer key this week; Know how to check, ",
+   "c": "Results",
+   "d": "2026-12-24",
+   "s": "Organiser",
+   "x": "Reported by Organiser. Open the link for the full notice.",
+   "l": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQeWVQSHdGUnFFUjRBZ3NpcHdEb0xHUUZtNVA3eFhnUzlBdVY4R1lkLWFfa3RGNjYzTFBWclYyVkNEaWZ4ZnBVRS1xWmZrQVZETlRzS2JqM1Zac1o4VTlkSW5uRnA3RUhQWGpOOEQwM295ZUllN3h2aHFLZkRXWmVvYW9IcGZRS0VtdFFGSWVZTjZVbkNWYzNTY0hCRXNhSGlqVEpWR0RrNEJkVGpDODY0a0hjTWRqenJfVFBPQXQ5eGxXeGY2RDlwVERScllyekJTZ1ZwQkNRU1FZWTZuYTEyVDhSbjdwNklWVmgtcU1RbWd5UdIB9wFBVV95cUxQVXBZbmpUZGtGTVEyUi1YX2djeWJMbENHcF9KMUNVcHU1eVFHQ2hNaUluY1lwSmgzbDZoYk9HQmsxQmNwX1JUMmVBMTBBblllbi0xeHJfTUJZM0RkY2lBTnFiTnpjQkZVQWpMbV9vaWNrbWhaU0c3MzFKVEpCOGtRN2lZRl9LRE44VkNheDN2QWw3RkNybldKNW5PMkVBLTZ0VHBWdVdOdjlOcFg1RkJycGozOFZxcVlTQ2czc21wUEliekhrRmRoYUhGYXYwUGxoNWY5MTZOcXVNbzd3TUZ0emxNRDdmUXgzcVVQYzZ0SEc1T0hCOGo0?oc=5",
+   "n": 1
+  },
+  {
    "id": 638278906,
    "t": "UGC NET December 2026: Over 7.53 lakh candidates appeared, 2.22 lakh remained absent; Tami",
    "c": "Results",
@@ -351,16 +331,6 @@
    "s": "AglaSem News",
    "x": "Reported by AglaSem News. Open the link for the full notice.",
    "l": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBXMWsxOGJJOXIxSlJpR0VxdS0yUHpweWc2RXBkSjdSQ2VnUU8tZVRaRGs0Qi1QRXNOdWxYYUlXWkkzWWI0eEpvVjNGWUxmOFFzVjM4RkI5SGJ4VjRxTmYtTndBSGlQQTZWMjgyelZ5OEVUVndvNU5IVWhzcw?oc=5",
-   "n": 1
-  },
-  {
-   "id": 442786554,
-   "t": "Race Result | 23 Dec 2026 | Happy Valley | Race 7 SATURN HANDICAP - Sec2 | HK Racing",
-   "c": "Results",
-   "d": "2026-12-23",
-   "s": "South China Morning Post",
-   "x": "Reported by South China Morning Post. Open the link for the full notice.",
-   "l": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1BaU93cVdfNHVGY1RLdEVVa2JReTRNQUh6YzN1SlplM2NXSTFQODdMQUFuWVV6RmdrZmFXNU9NNXlvd0d5b2EycmFJcWZmcl9yeDA2bk5RenM1UkdVMnBfQnBnYV8zUkk?oc=5",
    "n": 1
   },
   {
