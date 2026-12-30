@@ -1,22 +1,6 @@
 {
- "updated": "2026-12-29T23:10:37+00:00",
+ "updated": "2026-12-30T05:12:28+00:00",
  "items": [
-  {
-   "id": 206,
-   "t": "BPSC TRE 4.0 — Computer Science Teacher (Class 11–12) Exam Calendar",
-   "c": "Jobs",
-   "p": "High",
-   "d": "2026-12-15",
-   "posted": "2026-11-19",
-   "s": "Bihar Public Service Commission (BPSC)",
-   "y": "4th Year",
-   "k": "BPSC-TRE4",
-   "x": "Bihar Public Service Commission (BPSC) notified 407 Computer Science Teacher vacancies for Classes 11–12 under TRE 4.0 (Advt. No. 15/2026). Eligible CS candidates include B.E./B.Tech (CS/IT), MCA, M.Sc. (CS), or BCA with PGDCA (with STET Paper-II). Monitor the official BPSC Exam Calendar (updated Nov 19, 2026) for exam and document verification dates.",
-   "q": "B.E./B.Tech (CS/IT), MCA, M.Sc. (CS), or BCA with PGDCA (with STET Paper-II)",
-   "v": "BPSC Official Portal (bpsc.bihar.gov.in)",
-   "l": "https://bpsc.bihar.gov.in",
-   "pyq": "BPSC Question Booklets (PYQs)"
-  },
   {
    "id": 207,
    "t": "Google Summer of Code (GSoC) 2026 Program & 2027 Prep Archive",
@@ -58,20 +42,6 @@
    "x": "Official Final Regional Selection Pool standings published for the ICPC India Preliminary Contest 2026, listing qualifying teams, institute names, problems solved, and scores.",
    "v": "ICPC India Selection Portal (indiaicpc.in)",
    "l": "https://indiaicpc.in"
-  },
-  {
-   "id": 214,
-   "t": "NIELIT ITL / Basic Computer & Certification Exam Results",
-   "c": "Results",
-   "p": "Normal",
-   "d": "2026-12-15",
-   "posted": "2026-11-06",
-   "s": "NIELIT Student Portal",
-   "y": "All Years",
-   "k": "RESULT-NIELIT",
-   "x": "NIELIT September/November 2026 certification and ITL results are available for viewing and printing by roll number and date of birth on the official NIELIT Student Information and Enrollment System.",
-   "v": "NIELIT Student Portal (student.nielit.gov.in)",
-   "l": "https://student.nielit.gov.in"
   },
   {
    "id": 182191534,
@@ -134,130 +104,130 @@
    "n": 1
   },
   {
-   "id": 378622131,
-   "t": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip",
-   "c": "Exams",
-   "d": "2026-12-29",
-   "s": "Adda247",
-   "x": "Reported by Adda247. Open the link for the full notice.",
-   "l": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNWFvcDZJUE1tMFJiV05rMUJwRGpUdHppMUNoWlhFYTdDRTBYY0xnMWJCM2JnS0NjR3hLM1pjbkhmaDFiSXQyQk5LQTh5U2hINmI3aWMwQV9FQUQxYkl3eUJPQ0g3S011LTNBeTRZM0pFaWY0RXVSdmIzRTF4MGR6cGd3?oc=5",
-   "n": 1
-  },
-  {
-   "id": 835868033,
-   "t": "CUET PG 2027 New Changes: Discontinued Papers and New LL.B. Paper",
-   "c": "Exams",
-   "d": "2026-12-29",
-   "s": "PW",
-   "x": "Reported by PW. Open the link for the full notice.",
-   "l": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5tdE9ZVDhoMFFQOWNvV2Q0ajBhTTNlUWhEUE5wRGlURklzTWV1dGswb2hmcm9RbE1IY0FsNnFXS1Zyck92dEhLZWpZNlIxOE10Ry1rMm5VUUx4NkJ3RjNpNm9oeTZVVktZRWc?oc=5",
-   "n": 1
-  },
-  {
-   "id": 399734871,
-   "t": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
-   "c": "Exams",
-   "d": "2026-12-29",
-   "s": "Adda247",
-   "x": "Reported by Adda247. Open the link for the full notice.",
-   "l": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZ2sxQXNlbm0yR1ZZMlo2R3puSEppYVM3NlE5SFJNc2t2ajlNQ0EyTXg1UE9ocDRRbWhwd0NFMmxkNERGYnRBbkdWQkx0czMyVTlRdzJUX2d2RmtReGkydUtpeU9FeG1PdnByTmhUOENFbDFqamQwM2phNjRfWWlIbjBOOA?oc=5",
-   "n": 1
-  },
-  {
-   "id": 528367174,
-   "t": "What to do After Qualifying NET JRF? Career Opportunities After UGC NET",
-   "c": "Exams",
-   "d": "2026-12-29",
-   "s": "Adda247",
-   "x": "Reported by Adda247. Open the link for the full notice.",
-   "l": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0tVkFlME1NTTdFOFpxeGduMWVveldYcVpIdEI5V09sMW9GclpFaGNGQzZlT05qRlkyOEtMMk1RUUJTTWZrdGl5Z0I4ODFYb0lLN0lHRW4xWVR1YmdkRVM2aVQxc2VwSnE5VFJYemtkUXg?oc=5",
-   "n": 1
-  },
-  {
-   "id": 111522937,
-   "t": "NTA extends last date for UGC NET December 2026 exam applications",
-   "c": "Exams",
-   "d": "2026-12-29",
-   "s": "News On AIR",
-   "x": "Reported by News On AIR. Open the link for the full notice.",
-   "l": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNamthMDN1ZDhnRjhkd0hjaUZhUnhBcVRYbEsyRkRJeXU4WnN3TGZFZEV5TzRia1hfQzRzdjI1RWVEYXZETW5Held1Q0tVemE2cXlWWENpZy04TFFjMy1vNlN6THFqbjFTay0zTFdoR21pSzh0bUVNelAzejlRY3NPZzFWS3hYaTM2RkljWXJxQVNmQlpmSEE?oc=5",
-   "n": 1
-  },
-  {
    "id": 777050732,
    "t": "UP TGT PGT Syllabus 2026, Subject-Wise PDF Download and Exam Pattern",
    "c": "Exams",
-   "d": "2026-12-29",
+   "d": "2026-12-30",
    "s": "Adda247",
    "x": "Reported by Adda247. Open the link for the full notice.",
    "l": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80Y2dwQzJzdW5UN0k1ZWhGc2NPQnVPcVpQMDFqNjdyRWR6a19HM2ZrNEJ0eWgzWjlBY0pHZlVjNVRQYXJIS3FXVGlmVERsUEJyYnBKd0kzdWp5c2xxdU9ReXc3eVVySFljaGU3dTdGUU0?oc=5",
    "n": 1
   },
   {
-   "id": 525410054,
-   "t": "JEE Main 2027 City Intimation Slip Releasing Today; Know What Details NTA Will Provide",
-   "c": "Admit Cards",
-   "d": "2026-12-29",
-   "s": "Shiksha.com",
-   "x": "Reported by Shiksha.com. Open the link for the full notice.",
-   "l": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPODRudnVka3FNcV9SeDktWUc2TXpZSVFtMUpXd0lpMG5aWlEwOVVCMVFIVW5NYkJfZnctSnpUcF9yYXIxRUY0SXNxOEdzR003NkJxQmphbGJxSzBnTzU1NVZ6TVdoOEhxdHhMdkpJV09xbXZfUjk3N2NJTDNxX0dXN1d2WlZFOTZiaGtBbk1DY1hQODhDbDA2M2lFczZGLUlmc3BwejRiZE5QUng3a0RfOHVwaFpBVlJSMVBaRGRwdGpfd3FTRmZuMDhHbzl5VmxEcHN6QnhoUQ?oc=5",
+   "id": 378622131,
+   "t": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip",
+   "c": "Exams",
+   "d": "2026-12-30",
+   "s": "Adda247",
+   "x": "Reported by Adda247. Open the link for the full notice.",
+   "l": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNWFvcDZJUE1tMFJiV05rMUJwRGpUdHppMUNoWlhFYTdDRTBYY0xnMWJCM2JnS0NjR3hLM1pjbkhmaDFiSXQyQk5LQTh5U2hINmI3aWMwQV9FQUQxYkl3eUJPQ0g3S011LTNBeTRZM0pFaWY0RXVSdmIzRTF4MGR6cGd3?oc=5",
    "n": 1
   },
   {
-   "id": 482323615,
-   "t": "JEE Main 2027: Session 1 City Slip (Dec 30), Exam Date Out, Syllabus & Latest Updates",
-   "c": "Admit Cards",
-   "d": "2026-12-29",
-   "s": "Shiksha.com",
-   "x": "Reported by Shiksha.com. Open the link for the full notice.",
-   "l": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4xZ1l5VWhxV3FpblctZHRScDlZZmJJbTlvTDFJaEx2ZTdhQzZUanFpUEJDSTdHdWRERDRNN0p4bDNqRDZoZlRnc3hOLU53YnYtY1pSQWs5aGJMMmJuVTFOR2F3UDRZbXNlby01WHh6ZVBaWURZVnU2TGRzR0E?oc=5",
+   "id": 619856848,
+   "t": "Telangana Assistant Professor Vacancy 2026 OUT for 526 Posts, Notification on 1 December",
+   "c": "Exams",
+   "d": "2026-12-30",
+   "s": "Adda247",
+   "x": "Reported by Adda247. Open the link for the full notice.",
+   "l": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWTZ5UmVVdHpVSVlCQUN5blYxaE95RGh5YW9PUjVjNUZ5NS1wUGMyc0RwMmFzdUk5bThVa0R2M2Ffd1ZpQ2wtZVlHX3VzVW9Oc0lYVE4wenUwSVdvbTByMl8zSFFabW5nYzNsS05zcnh2WDcwbzBtemk2dDhwS3JUVHVtTVNJaVN0YkpBVzB3eTNReDVjNHc?oc=5",
    "n": 1
   },
   {
-   "id": 490129240,
-   "t": "JEE Main 2027 Exam Date (OUT): NTA JEE Session 1 & 2 Schedule Released & Notification",
+   "id": 815296429,
+   "t": "BPSC TRE 4.0 Selection Process 2026, Stage-wise Process Explained",
+   "c": "Exams",
+   "d": "2026-12-30",
+   "s": "Adda247",
+   "x": "Reported by Adda247. Open the link for the full notice.",
+   "l": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWldLVEFQdU1PZ012WkFodi1UYmZTM0Mtd0g1VDJZOU1qZmN5bzJBcTVsOGpjVEZiQ2QtMXdCaFVmWGpQNGlZUDFYYnEzVXktU2ZVYU9hT2ZQVFItUW0wNUV6OFBfczhMUU9XcHFfc1FvTVVqaHI1Slp5U2VZQlp2dlhTUGdmXzhCbWR3cXVUalZzckw1Y1BNNUxyVEFERGpzVWllcVZqUURtbElX?oc=5",
+   "n": 1
+  },
+  {
+   "id": 574039570,
+   "t": "Bihar DElEd Admission 2027 Apply Online, Last Date Extended to 31 December",
+   "c": "Exams",
+   "d": "2026-12-30",
+   "s": "Adda247",
+   "x": "Reported by Adda247. Open the link for the full notice.",
+   "l": "https://news.google.com/rss/articles/CBMiekFVX3lxTE93NkFUR2owRllPWF9nbFBZM1A1R0ZHUFYyWE1TTUZ3ZUc0b0F1M2toVDdJeHNLMzZqeS1uRERkdmZmNFdRRF9TRzQ2WlJoR29fbzdfTDRnejlET1JyVXRReWUyNFZDdUI4NFM0ODFpSFc5ZEFUV1B6ZTVR?oc=5",
+   "n": 1
+  },
+  {
+   "id": 798301896,
+   "t": "Bihar BET 2027 Notification, Application, Exam Date",
+   "c": "Exams",
+   "d": "2026-12-30",
+   "s": "Adda247",
+   "x": "Reported by Adda247. Open the link for the full notice.",
+   "l": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5rNWgxWThtWUhFYzJITnZYV3NLRnJWT1JRVm9DV2R2WktRd0tZMTVNUlN5aXRGT2gyRFBEQ2RHUVNNVmxmZGVTaDZGQ1lPam1YNkpObDRDQnpOMzY1ajZWUS1n?oc=5",
+   "n": 1
+  },
+  {
+   "id": 506387513,
+   "t": "JEE Main 2027 City Intimation Slip: NTA to release exam city slip today at jeemain.nta.nic",
    "c": "Admit Cards",
-   "d": "2026-12-29",
-   "s": "Shiksha.com",
-   "x": "Reported by Shiksha.com. Open the link for the full notice.",
-   "l": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOLVpMQlFSMjNfWVp0SUhpRk9TNXRxTnB6TkxTbFdlZW8wMmFoVFdkcEtpWEtpTlVzd1VHVHVScWI0dFM5TUZ1SkpvRUd2NERoNlBEWUtQbm85ODl6VVpMbnR3ZUFDV3g5QTlPUUtGNmd5LU1WZnhHbmhGQ3FuNTROWElQMU5ScDZ6R2c?oc=5",
+   "d": "2026-12-30",
+   "s": "The Economic Times",
+   "x": "Reported by The Economic Times. Open the link for the full notice.",
+   "l": "https://news.google.com/rss/articles/CBMivwJBVV95cUxObGZnWWpoWkQ4dzVFV3Y5bTJrTXR5a0M1anoyQm0taWN4b2haRS1IWVVMNXNhemJ4bkRuMl92UVdSbnJCZ3JIZXNBYmpNQzhZUVI3VHVOUXI5dUQxcERiMUt3alppODg4elQ1R3hZdkZDM2Z2TG83WEdtZXV6X21FbURFVWJHRThPcmRsRHRLUFA1Vm1VeUM4bUViZGZQMlhxWDJnbW1RNmtGWDVENi00Wk1KOEpVaXBqVmNSaTA2WEJYdkdXS1VuRmdrQlhDY1QxaVhfU0VfSUxpdllqdmlwQnB3LUxWSmtLa01EZWg5b0VISy0yNVRXdFY1YlJxUnVLTkFsZmtQOEQyZ00xdE9qOTUwbEtZWFdabDZ0cXVZeVhlUWwzWm1Tclg0RU5OREk2MDEzQVpoY1pNZUdCMTNF0gHEAkFVX3lxTE1ob2pOaEJ4ZHY5WHE2WWQ1QTR3OXMzbUgxemE1Vmp3RzdfRWFJT2ZBVVRYblh1RGp1ejkxMkthVnhXcDByQ1VSRmp4ZkRyYWJqOGYyQy1SWlNVUF9VendKWXlwdjk1OGtWalI0bEUtWnlpbmNLZWhqWFhEX2NvVWY5WXBVc04yUTNyUFl4NDM5NkJhVTJ0UGpMazh0TVFMNThaQXZwVkI0WHFnNTJVN3R4aS14bTdGd0NkVWZwR3JUNGRBdFJKdXZVV1dSRlBac0l5Vlp6YTJScTNVMVNlTDNTYlVzaE8tSklhY0lZRmJkZGxzcW10RUlrcFA0d0dfWG9TLUF1Zi1RbmE1RllyRUdHSDNIY2lCRkp5Y055eEdzN1J1NU1OeEFvNEJ6dWlHMGNwOTRERlNoUnNibVZhZjdWaDRIcA?oc=5",
+   "n": 1
+  },
+  {
+   "id": 856686000,
+   "t": "JEE Main 2027 City Intimation Slip Today: NTA to release Session 1 exam city details at...",
+   "c": "Admit Cards",
+   "d": "2026-12-30",
+   "s": "Moneycontrol.com",
+   "x": "Reported by Moneycontrol.com. Open the link for the full notice.",
+   "l": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPeW1ZUFlNRU91R3ZOZWJmdjBhbXJqNEowa0YwS3U0cWpLdXd1bEtiREhqc3NiajV5S2Fha1NwTWRQUHJzZXJSMUx6bk93TklWMEFLRzVZWHowTFBTUUdqM1Z6b2lEUXp2S0lSWHk0QmVrTFQ3S0F4c2c1VS04czdfeFBaVV9SZmxwRnIzLTJ0LWd0aWo5OWpEWldGNHdmODZWVmFQTVFVeHJXZnhYNl9PNjFROHdmc09FMXNhUU9RNlhfWTdsRlc0bWk3WF8yYmNQNV9ieFJkVV9TRUFMX3JqempOcVl6RlBrR1JfbkxVc3FUbEp6QWtiWEUwR2phWnFIbktMMUk0UEpySmtmWkhobU9R0gGbAkFVX3lxTE5XSzVhSW82UDdmNlUxWTFJLTI0eDROVXB4OFEtbU0zOWxaZkNOUzd2VzJVTHhrbUM3TTJob0QyM0lqVFJjMlkzdGNJZ0sxVG5CZDJKSU10TmxodDZ1a3pDRkFrbmtsbTFHZlhHOE8xbkgxbzRzN3VjQ1VnNW50bVgtU1EwQTJkVGdmT3Q0dzQyc2VZd1REQnVDQnlwSnVDb0NBc1kzc2dTZzZHTERlSjNjMTVsaDdpT2dMN0hHdkhPdnNmcDlOYm9OWGZ1VUNxdURHR3JIdWVCNWt2LXJJekZRVFFyZ0Z0ZFoySjBkQmtSUjRlNkxZak1Yak5CdkFpR0NJR3BkWGpDa0VteWFRdzFKQjdpZnh2SElySm8?oc=5",
    "n": 1
   },
   {
    "id": 498944504,
    "t": "JEE Mains 2027 City Intimation Slip Date Out By NTA - Check Latest Update",
    "c": "Admit Cards",
-   "d": "2026-12-29",
+   "d": "2026-12-30",
    "s": "Careers360",
    "x": "Reported by Careers360. Open the link for the full notice.",
    "l": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNTF4MUxkdG1ZMUppdzIxMy0wd2pDQW5NZEpUUkdaclNaaEp5aVc0eVg2Nzl5OUJFcXdCejR2UDJKNklfVUZ4YXpLRENZM3czYm0wVm5yZ0lnaXNtWUYyT0JjYkJ0dUczTHFROGRNNlNqMmNjeXduY0VPaGQzUFUzN1NXSkFlaEp2VFJfQjkzTEtlMkM4YndRQVZBNlpyUFFwa203Tg?oc=5",
    "n": 1
   },
   {
-   "id": 213131978,
-   "t": "JEE Main 2027 City Slip Date, Admit Card and Exam Schedule",
+   "id": 203279414,
+   "t": "JEE Main 2027 City Slip Release Time: NTA Official Update and Last Year Trend",
    "c": "Admit Cards",
-   "d": "2026-12-29",
-   "s": "Dainik Jagran MP CG",
-   "x": "Reported by Dainik Jagran MP CG. Open the link for the full notice.",
-   "l": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNN2IxMzdGc3hxemtlelRlbXdaTTF6eU1LZ21BSURfNGtBMmVQaFVNZnNvMVJERXNUZ3d6QmRtLS16eWwtNnZ6bnNWSXhlUkZydFA4aTUxRENBV0k1LWNYNVNlWGU0d1lDYTA4YXFjczk3ZThaUF9HcTllMm5saTRZRjJPekxxOXFtX1pqUkFZeFVTWVk0T0RMS1pGSkdNamU4ZGJqWkw5UVdwSUF1cGc?oc=5",
+   "d": "2026-12-30",
+   "s": "Careers360",
+   "x": "Reported by Careers360. Open the link for the full notice.",
+   "l": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNjMwWGFMUHBVd2wtbElRdlVlMGNMWXpsdkdjMXRFRzdjejRKYWdiNDdydGtRSGtvVGVOOUl4aFF5c3oybHUyUFU3bHpTaUZMRl9sQWEwMDViTjk0OVdjWGhJeUt2aVdoc3hFb3RmWkZmZU5IaGZuQjJkb2F4bGZNMmVfNU01ZkdQRmhSX2JkUEpQLWdEaGdyc2dsd0tud3RKbGtoYVVUaXBEUQ?oc=5",
    "n": 1
   },
   {
-   "id": 800677957,
-   "t": "JEE Main City Intimation Slip 2027 Out Today: Official Link at jeemain.nta.nic.in",
+   "id": 520078621,
+   "t": "OAVS Admit Card 2026 OUT, Download TGT, PGT and Principal Hall Ticket",
    "c": "Admit Cards",
-   "d": "2026-12-29",
-   "s": "Careers360",
-   "x": "Reported by Careers360. Open the link for the full notice.",
-   "l": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ZenJWdjlJbmJuTGlQUHpsV1ZkV3Z0X2t4bmJ4R0JaRUpKYnRibXhKa1Q3WXdtb05VT1lfeVdUZVZZRUZyVGZpMzJvVi1pZEpJcWhwNktnRVpRX1hJRGhsdDU2ZkhMQ1B6X2R1ZlFoeHBFOVlxMVI4ZVluZG01QQ?oc=5",
+   "d": "2026-12-30",
+   "s": "Adda247",
+   "x": "Reported by Adda247. Open the link for the full notice.",
+   "l": "https://news.google.com/rss/articles/CBMickFVX3lxTE5wbmdNOG9uUkpLQ0FZdlg0NzdYcDZrS0JFRmZyUG9LMU9raC1mLV8xcHJLTnVkSEFWWFIwUHdXXzAtcWtZU2w1SGpGX2NaVFdTN1ZEbjVmUGVoUm1QN25LWkFuMGM0QnE0b3RCbGRsUkFwUQ?oc=5",
+   "n": 1
+  },
+  {
+   "id": 490129240,
+   "t": "JEE Main 2027 Exam Date (OUT): NTA JEE Session 1 & 2 Schedule Released & Notification",
+   "c": "Admit Cards",
+   "d": "2026-12-30",
+   "s": "Shiksha.com",
+   "x": "Reported by Shiksha.com. Open the link for the full notice.",
+   "l": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOLVpMQlFSMjNfWVp0SUhpRk9TNXRxTnB6TkxTbFdlZW8wMmFoVFdkcEtpWEtpTlVzd1VHVHVScWI0dFM5TUZ1SkpvRUd2NERoNlBEWUtQbm85ODl6VVpMbnR3ZUFDV3g5QTlPUUtGNmd5LU1WZnhHbmhGQ3FuNTROWElQMU5ScDZ6R2c?oc=5",
    "n": 1
   },
   {
    "id": 877825461,
    "t": "Race Result | 29 Dec 2026 | Happy Valley | Race 1 TIU KENG LENG HANDICAP | HK Racing",
    "c": "Results",
-   "d": "2026-12-29",
+   "d": "2026-12-30",
    "s": "South China Morning Post",
    "x": "Reported by South China Morning Post. Open the link for the full notice.",
    "l": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE50TDRRaTVMaGlhTFlDUkpTanhTZ0lTT1dGeWZqOGxhVU9ZQ0VjLUVza1FvU3o0YWJqY0Fwa3ctSmpBVGFPdUZEazM3emhXYUtKRW1jT1hUUENXcHVIeWg5dHozUDcxZmc?oc=5",
@@ -271,6 +241,26 @@
    "s": "Shiksha.com",
    "x": "Reported by Shiksha.com. Open the link for the full notice.",
    "l": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOEgwUXdjNG5pMi1wY2Vjb0VTRmV0RFRCSjBhTmV3bTFHSEFTcmtlY1c4eFBnZjZWZ2JKelpMalZKNG1DYl9FYzhsNlc3cGkwdGcwZVR5SENsZGFjR0xJNmNnUmtMcloweGtmSllTZTFmck9jb3hxZlJJQ1psX1R4QmZRSWNfU0s3azdhQjYxMXhCcTdkeE5EUE5vcmlhUQ?oc=5",
+   "n": 1
+  },
+  {
+   "id": 375072045,
+   "t": "NTA WhatsApp Channel: Get Exam Dates, Admit Card, Answer Key and Result Alerts, Check How ",
+   "c": "Results",
+   "d": "2026-12-29",
+   "s": "Jagran Josh",
+   "x": "Reported by Jagran Josh. Open the link for the full notice.",
+   "l": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRDJUOWJldTdFVkJ3dUFfeFc5ZzFVejg2ODJwVzUzWnFYTmJKUUYybWhOLTJtMFJqWldVbWUxampJTEh3dnJxWHFWSHVBUzl4MmExQjRRbUI5STJJOEpRU1NuNVlCSE5oOHhkbndKWFVkV0g1SmVFSm1NLWdIWXNrZE9SbXRVcG43b0gwVjlZQy1NMDNhLXp4LS13U3NnWExmVXhFME1UTnRaSVhwQmhqVDVQak0tWlRUcFFqX1NhTWRPbFVreUlLNE9wWXfSAdMBQVVfeXFMTUJXVU9zcWYzSHdoWkxqTDZ5bW9kWllhT3YtTzNfbTlDZEFWbVJuSk5BZmFrR3M2RW8wU0hzRGFCa2ZpSS1OZlpNUXJ3dFZPX2hrMWgxNkEtcG1mamVGbEozd0lGQjJ3cU44dGRHWW9HWHpmRXRQcExtSllCMWlpT2s4S2NnV3JheEdORENuTEJYVHZxcDlYT0pCNUNnekJySDhydmh4SFlkSDJHVExwVHEtcV80dk5CeE82eFhQNDRTV0RKOVRxT2Mzc0FITXMxak1Rcw?oc=5",
+   "n": 1
+  },
+  {
+   "id": 97533587,
+   "t": "NTA Proposes Single GRE-Style Common Aptitude Test After Class 12 to Simplify UG and PG Ad",
+   "c": "Results",
+   "d": "2026-12-29",
+   "s": "Jagran Josh",
+   "x": "Reported by Jagran Josh. Open the link for the full notice.",
+   "l": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObTNGajFTcFNSV1hsNlVnalBZTTdSSy0yanp6SVhjMkpyLWQ1UE0wdW9xY3FZLW5ZeFUza25TcWJOV1FCYjJYdWlYemJQbTVZLXlUdEFxUFZ4Ql9fVE5nQVFpUnowUWhiNk5ncVNEM0I1RWF3RVc5eHIyOWtndWlGcUY4bE5BMjZ4NmcxVGRjcW16bXQzaXdUUGdsOU5SdWNGdVJibTJQMUZRUmpjTVVSZHh3dFQ4SFRReHVEQXgwNXhMbFpLYXE0VFNLRjlMTEpoS1HSAdgBQVVfeXFMTXloMXJOa0tRNk1NSnhRU284VUZnaFJ4UUo5ZFI2YVdFYWQxdWVEaTlsU0xfNDlGQ29hZlhkZ2x6Nng4MmFWeThFMnRJdXZxU2x3bTV0U2JZU3d2ME5qQXQ2TThSd0RGZHI5WERUbEU4NDBvUFk4Wl8zX2hHVDdnY3QzM0xYVUlJR1Nwd05FSjh5bHJuYk50ZkFlbXNhSkpFZmdlQ2ZsVHVfMnNNTXp0SXFHTlBzNnE1NFhLWmp0QmZOMm5DS0JqaHRBS1NHOEJiay1aWENtSTFW?oc=5",
    "n": 1
   },
   {
@@ -291,26 +281,6 @@
    "s": "Moneycontrol.com",
    "x": "Reported by Moneycontrol.com. Open the link for the full notice.",
    "l": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPX1p6aE0xWEh2WTB4dlpGVkFBMGZpSS1WUlJzZFNwSkJ3dUEweXB5ZUtYdFhwTVlzcURmb1hTWDFpaFFmblkzMEFOUmNLSjZza3dsU2FBM2laVzFMZDZOWVBaTnNIRDNIX3VUYlNuN0dPbUtwaFZMRUhYZnN2YUVaUnRUcDVUbU0xdVdxNVUxQ2RNNDFrZGtsWFdDd05tZVdwcE5BMkhEZ1lrdjk5MEMyby1zOHVIYzIwQzluQUFCcDliOGJta0RYUDRCLU9nTW41OGZYMEZVLW5JWkZmY2VOckdTaW5WemREUmJOclY3NHkxQ0x1eW1POWI4VmEtMzRta1E1cGpNeHFpV1NRVTZCUg?oc=5",
-   "n": 1
-  },
-  {
-   "id": 345180976,
-   "t": "IIT Madras GATE Safe Score 2027: Branch-Wise Cutoff for M.Tech Admission",
-   "c": "Results",
-   "d": "2026-12-28",
-   "s": "Careers360",
-   "x": "Reported by Careers360. Open the link for the full notice.",
-   "l": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYzMzSm50VnBwNS0yS0NuMmtPeHRqU0ZXdDFYR3lDa2tSWXlkc1JzZlFoQm5TaTMxM21VMUZtdHJkdGhlRUQzRGd5UWttWm8yNUpPQjZUSk1EV2lwRFlRWXRtZy0wdl90cWJFTU1EdndlUFJsNmNXZWVxM1pieGNsRGRJYXVmdl9LQjcyTGhjd2RWRUV6MExoZ25vdHhsRXNoMko2ZzdrUWZpMU5hVmsyVkxOeHU?oc=5",
-   "n": 1
-  },
-  {
-   "id": 662871625,
-   "t": "Why Can Statins Make Muscles Ache? Scientists Find a Leaky Calcium Gate",
-   "c": "Results",
-   "d": "2026-12-28",
-   "s": "Around Prague",
-   "x": "Reported by Around Prague. Open the link for the full notice.",
-   "l": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaVRCX2EyMzZXVl92SU9UNnY0cGVWQVZiQTZ2YjdVTEg2ekdmc3Juc1hOMU9VX3ZuQkxKNlAzSjZPWHRXODIzcTFZSTJJOWppWTM2QXVOZlA5b1dwRjVFMHRPYlFEMjNtUWIwVUY3cW1Bdk5DVFh3akVmcWMtUkNCSktITTB6ZU1EdjQtSzBDUmRTX29ycjRlMm5wdndZNXk5R01aRFM4VXN6bTBwLW1J?oc=5",
    "n": 1
   }
  ]
